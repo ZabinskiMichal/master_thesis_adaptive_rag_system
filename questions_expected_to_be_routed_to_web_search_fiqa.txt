@@ -1,0 +1,10 @@
+What is S&P500 index and what is it's current price?
+Can you list the top 3 renewable-energy ETFs by net inflows in the last month?
+Which renewable-energy ETFs have the largest net inflows over the past four weeks?
+What is Samsung Electronics’ most recent closing price and daily % change?
+What are the current quotes (last, bid/ask, daily change) for the nearest S&P 500 futures contract?
+What are the current 401(k) employee and catch-up contribution limits, and have there been any recent IRS updates?
+What is the current federal funds target range, and what are the market-implied probabilities for the next FOMC decision?
+Has Samsung Electronics recently announced a stock split or share repurchase program? If yes, what are the key details?
+What are Samsung Electronics’ latest quarterly results (revenue, operating profit) and the forward guidance from the most recent earnings release?
+What are the current income thresholds and contribution limits for Traditional IRA and Roth IRA, and have any changes been announced?

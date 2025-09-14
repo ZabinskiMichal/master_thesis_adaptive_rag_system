@@ -1,0 +1,10 @@
+What is epigenetics, and how does it differ from genetics?
+Conceptually, how does bisulfite sequencing distinguish methylated from unmethylated cytosines?
+What is allele-specific expression (ASE)? Give a toy example to illustrate it.
+In simple terms, how do microRNAs regulate gene expression, and how is that different from siRNAs?
+Explain the difference between sensitivity, specificity, precision, and recall using a small, made-up confusion matrix.
+How do innate and adaptive immunity differ in their typical response characteristics?
+Describe the central dogma of molecular biology and how epigenetic modifications can influence gene expression without changing DNA sequence.
+Outline a generic machine-learning pipeline for biomarker discovery (high level, no domain-specific datasets).
+What makes a good clinical biomarker? List key criteria and briefly define each.
+A diagnostic test has 90% sensitivity and 95% specificity. If disease prevalence is 10% in a population of 10,000, approximately how many true positives, false negatives, true negatives, and false positives will you expect?

@@ -1,0 +1,10 @@
+In one sentence, what is the difference between a call option and a put option?
+What does diversification mean, and why can low correlation reduce portfolio risk?
+If you contribute $200 per month to savings earning 5% annual interest (monthly compounding) for 2 years, roughly how much will you have?
+Explain dollar-cost averaging and give one advantage and one drawback.
+In plain terms, how do Traditional vs Roth retirement contributions differ in when you pay taxes?
+What is maintenance margin in futures, explained simply and without numbers?
+If an insurance deductible goes up, what typically happens to the premium, and why?
+A stock finishes at $50. What is the payoff at expiration for a long call K=$45 and a long put K=$55?
+List three marketable skills that improve employability in finance or business roles.
+Define opportunity cost and give a quick personal-finance example.
